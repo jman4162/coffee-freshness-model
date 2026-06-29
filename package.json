@@ -1,0 +1,39 @@
+{
+  "name": "coffee-freshness-model",
+  "version": "0.1.0",
+  "description": "A transparent, heuristic model of when roasted specialty coffee is worth brewing, freezing, or marking down.",
+  "type": "module",
+  "license": "MIT",
+  "author": "John Hodge",
+  "keywords": [
+    "coffee",
+    "freshness",
+    "perishable-inventory",
+    "pricing",
+    "specialty-coffee",
+    "roast"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "MODEL.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.9"
+  }
+}
