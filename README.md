@@ -18,13 +18,13 @@ The math and assumptions are written up in [MODEL.md](./MODEL.md).
 ## Install
 
 ```bash
-npm install coffee-freshness-model
+npm install @beanbench/coffee-freshness
 ```
 
 ## Use
 
 ```ts
-import { computeResult, DEFAULT_INPUTS } from "coffee-freshness-model";
+import { computeResult, DEFAULT_INPUTS } from "@beanbench/coffee-freshness";
 
 const result = computeResult({
   ...DEFAULT_INPUTS,

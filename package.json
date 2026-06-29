@@ -1,6 +1,9 @@
 {
-  "name": "coffee-freshness-model",
+  "name": "@beanbench/coffee-freshness",
   "version": "0.1.0",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "A transparent, heuristic model of when roasted specialty coffee is worth brewing, freezing, or marking down.",
   "type": "module",
   "license": "MIT",
