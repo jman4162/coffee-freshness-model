@@ -1,7 +1,7 @@
 # The model
 
-This document is the canonical specification. The blog posts and the web
-calculator link here rather than restating the math.
+The canonical specification of the model lives here. The blog posts and the web
+calculator link to it rather than restating the math.
 
 ## What it represents
 
@@ -62,16 +62,16 @@ slower. Effective age from a storage history is:
 a_eff = sealedDays + openedMult * openedDays + frozenMult * frozenDays
 ```
 
-Defaults: `openedMult = 2.0`, `frozenMult = 0.05`. These are tunable
-assumptions, not measured constants. Best practice is to rest first, then freeze
+Defaults: `openedMult = 2.0`, `frozenMult = 0.05`. Both are tunable
+assumptions rather than measured constants. Best practice is to rest first, then freeze
 airtight in small portions, so the model does not assume useful degassing
 happens in the freezer.
 
 ## Roast-style priors
 
-Each roast style carries a prior. These are starting points informed by the SCA
-staling literature review and BeanBench's resting guide, calibrated by judgment
-rather than measurement. The set is versioned by `PROFILES_VERSION` so a future
+Each roast style carries a prior, drawn from the SCA staling literature review
+and BeanBench's resting guide and calibrated by judgment rather than
+measurement. The set is versioned by `PROFILES_VERSION` so a future
 recalibration is a clean before-and-after.
 
 | Style | startDay | peakDay | goodThroughDay | ramp | staleLambda |
@@ -98,8 +98,8 @@ The freeze comparison counts good cups two ways: drinking the whole bag through
 at the working rate, versus drinking the first half now and freezing the second
 half (which holds its effective age nearly constant until thawed). When freezing
 recovers at least one good cup, the model recommends it and reports the grams to
-freeze. This is the option value of a freezer made concrete, not a claim that
-freezing makes coffee immortal.
+freeze. The comparison puts a number on the option value of a freezer, while
+staying honest that freezing only slows staling.
 
 ## Pricing
 

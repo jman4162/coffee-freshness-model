@@ -9,10 +9,11 @@ in days.
 The model powers the [BeanBench freshness calculator](https://beanbench.coffee/tools/coffee-freshness-calculator/).
 The math and assumptions are written up in [MODEL.md](./MODEL.md).
 
-> **These priors are heuristic, not measured constants.** They are reasonable
-> defaults informed by the SCA staling review and BeanBench's resting guide, not
-> lab values. Treat every output as a starting hypothesis to confirm by tasting,
-> not a verdict. The package reports no false precision it cannot support.
+> **These priors are heuristic, and should be read as rough defaults.** They come
+> from the SCA staling review and BeanBench's resting guide, calibrated by
+> judgment rather than measured in a lab. Treat every output as a starting
+> hypothesis to confirm by tasting. The priors are coarse, so the package avoids
+> reporting precision it cannot back up.
 
 ## Install
 
